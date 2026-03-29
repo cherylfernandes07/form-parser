@@ -1,0 +1,64 @@
+.contact-form {
+  width: min(480px, calc(100vw - 2rem));
+  display: grid;
+  gap: 0.5rem;
+  text-align: left;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: color-mix(in oklab, var(--bg) 94%, var(--accent) 6%);
+}
+
+.contact-form h2 {
+  margin: 0 0 0.5rem;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  font: inherit;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.contact-form button {
+  margin-top: 0.5rem;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+}
+
+.contact-form button:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.helper-text,
+.error-text,
+.success-text {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.helper-text {
+  color: var(--text);
+}
+
+.error-text {
+  color: #dc2626;
+}
+
+.success-text {
+  color: #059669;
+}
